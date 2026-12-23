@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite EchoBench."
+title: "EchoBench: Fourier versus learned audio fingerprinting"
+type: software
+authors:
+  - name: "EchoBench contributors"
+version: 0.1.0
+date-released: 2026-12-23
+license: MIT

@@ -1,0 +1,1063 @@
+{
+  "test_seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "unknown_seeds": [
+    300,
+    301,
+    302,
+    303
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "qdrant": "1.21.0"
+  },
+  "results": {
+    "fourier_hash": {
+      "known_correct": 20,
+      "known_total": 20,
+      "negative_rejected": 5,
+      "negative_total": 5,
+      "median_search_ms": 2.07428100000584,
+      "indexed_features": 12347,
+      "records": [
+        {
+          "condition": "clean",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 495,
+          "matched_fraction": 0.6118665018541409,
+          "feature_ms": 3.682997999987947,
+          "search_ms": 2.383215999998356
+        },
+        {
+          "condition": "gain",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 495,
+          "matched_fraction": 0.6118665018541409,
+          "feature_ms": 3.150224000023627,
+          "search_ms": 2.2147280000126557
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 312,
+          "matched_fraction": 0.291044776119403,
+          "feature_ms": 4.385380000002215,
+          "search_ms": 2.407099999999218
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 117,
+          "matched_fraction": 0.14606741573033707,
+          "feature_ms": 3.0952729999853545,
+          "search_ms": 1.8082699999979468
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 252,
+          "matched_fraction": 0.3146067415730337,
+          "feature_ms": 2.95023999998989,
+          "search_ms": 1.7811799999947198
+        },
+        {
+          "condition": "clean",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 483,
+          "matched_fraction": 0.5695754716981132,
+          "feature_ms": 2.9707700000187742,
+          "search_ms": 2.297768999994787
+        },
+        {
+          "condition": "gain",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 483,
+          "matched_fraction": 0.5695754716981132,
+          "feature_ms": 3.0567960000098537,
+          "search_ms": 2.07428100000584
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 315,
+          "matched_fraction": 0.28952205882352944,
+          "feature_ms": 4.43943999999874,
+          "search_ms": 2.387221999981648
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 103,
+          "matched_fraction": 0.1214622641509434,
+          "feature_ms": 3.205535000006421,
+          "search_ms": 1.9566790000169476
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 209,
+          "matched_fraction": 0.24646226415094338,
+          "feature_ms": 3.2108430000050703,
+          "search_ms": 2.126428000025271
+        },
+        {
+          "condition": "clean",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 494,
+          "matched_fraction": 0.57981220657277,
+          "feature_ms": 2.990388000000621,
+          "search_ms": 2.1155720000081146
+        },
+        {
+          "condition": "gain",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 494,
+          "matched_fraction": 0.57981220657277,
+          "feature_ms": 2.9695079999783047,
+          "search_ms": 2.0959530000084214
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 300,
+          "matched_fraction": 0.2764976958525346,
+          "feature_ms": 4.406741999986252,
+          "search_ms": 2.607234999999264
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 97,
+          "matched_fraction": 0.11492890995260663,
+          "feature_ms": 3.0429659999811065,
+          "search_ms": 1.9619059999911315
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 171,
+          "matched_fraction": 0.20260663507109006,
+          "feature_ms": 3.066579999995156,
+          "search_ms": 1.9558770000003278
+        },
+        {
+          "condition": "clean",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 422,
+          "matched_fraction": 0.4953051643192488,
+          "feature_ms": 3.0778670000017883,
+          "search_ms": 2.2716109999976197
+        },
+        {
+          "condition": "gain",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 422,
+          "matched_fraction": 0.4953051643192488,
+          "feature_ms": 3.0023760000119637,
+          "search_ms": 2.1869660000106705
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 307,
+          "matched_fraction": 0.2845227062094532,
+          "feature_ms": 3.7356949999889366,
+          "search_ms": 2.541578000005984
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 132,
+          "matched_fraction": 0.15348837209302327,
+          "feature_ms": 3.009797000004255,
+          "search_ms": 1.9284470000116016
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 206,
+          "matched_fraction": 0.23953488372093024,
+          "feature_ms": 3.15809600002126,
+          "search_ms": 1.8105130000094505
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.4024039999849265,
+          "search_ms": 1.8322850000060953
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.2584129999975175,
+          "search_ms": 1.6491460000054303
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.432438999993792,
+          "search_ms": 1.7665789999909975
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.2814870000095198,
+          "search_ms": 1.680792999991354
+        },
+        {
+          "condition": "silence",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 0.04650799999694755,
+          "search_ms": 0.0024739999844314298
+        }
+      ]
+    },
+    "fourier_vector": {
+      "known_correct": 20,
+      "known_total": 20,
+      "negative_rejected": 5,
+      "negative_total": 5,
+      "median_search_ms": 1149.4428279999909,
+      "indexed_features": 12347,
+      "records": [
+        {
+          "condition": "clean",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 733,
+          "matched_fraction": 0.9060568603213844,
+          "feature_ms": 3.682997999987947,
+          "search_ms": 1103.0338369999981
+        },
+        {
+          "condition": "gain",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 733,
+          "matched_fraction": 0.9060568603213844,
+          "feature_ms": 3.150224000023627,
+          "search_ms": 1141.1612539999965
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 535,
+          "matched_fraction": 0.49906716417910446,
+          "feature_ms": 4.385380000002215,
+          "search_ms": 1388.0830260000039
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 699,
+          "matched_fraction": 0.8726591760299626,
+          "feature_ms": 3.0952729999853545,
+          "search_ms": 1112.0245890000149
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 711,
+          "matched_fraction": 0.8876404494382022,
+          "feature_ms": 2.95023999998989,
+          "search_ms": 1028.0365819999986
+        },
+        {
+          "condition": "clean",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 774,
+          "matched_fraction": 0.9127358490566038,
+          "feature_ms": 2.9707700000187742,
+          "search_ms": 1242.2667110000134
+        },
+        {
+          "condition": "gain",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 774,
+          "matched_fraction": 0.9127358490566038,
+          "feature_ms": 3.0567960000098537,
+          "search_ms": 1184.2621429999838
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 592,
+          "matched_fraction": 0.5441176470588235,
+          "feature_ms": 4.43943999999874,
+          "search_ms": 1429.74417100001
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 765,
+          "matched_fraction": 0.902122641509434,
+          "feature_ms": 3.205535000006421,
+          "search_ms": 1085.030622000005
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 786,
+          "matched_fraction": 0.9268867924528302,
+          "feature_ms": 3.2108430000050703,
+          "search_ms": 1172.2045449999996
+        },
+        {
+          "condition": "clean",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 777,
+          "matched_fraction": 0.9119718309859155,
+          "feature_ms": 2.990388000000621,
+          "search_ms": 1232.5927530000058
+        },
+        {
+          "condition": "gain",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 777,
+          "matched_fraction": 0.9119718309859155,
+          "feature_ms": 2.9695079999783047,
+          "search_ms": 1130.450192000012
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 643,
+          "matched_fraction": 0.5926267281105991,
+          "feature_ms": 4.406741999986252,
+          "search_ms": 1424.3981170000097
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 759,
+          "matched_fraction": 0.8992890995260664,
+          "feature_ms": 3.0429659999811065,
+          "search_ms": 1082.008037999998
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 774,
+          "matched_fraction": 0.9170616113744076,
+          "feature_ms": 3.066579999995156,
+          "search_ms": 1119.8830710000038
+        },
+        {
+          "condition": "clean",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.013514739229024908,
+          "votes": 769,
+          "matched_fraction": 0.9025821596244131,
+          "feature_ms": 3.0778670000017883,
+          "search_ms": 1129.8572839999963
+        },
+        {
+          "condition": "gain",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.013514739229024908,
+          "votes": 769,
+          "matched_fraction": 0.9025821596244131,
+          "feature_ms": 3.0023760000119637,
+          "search_ms": 1093.9500190000047
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 598,
+          "matched_fraction": 0.5542168674698795,
+          "feature_ms": 3.7356949999889366,
+          "search_ms": 1404.1172899999879
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.013514739229024908,
+          "votes": 744,
+          "matched_fraction": 0.8651162790697674,
+          "feature_ms": 3.009797000004255,
+          "search_ms": 1198.6740609999913
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.013514739229024908,
+          "votes": 760,
+          "matched_fraction": 0.8837209302325582,
+          "feature_ms": 3.15809600002126,
+          "search_ms": 1372.762549000015
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.4024039999849265,
+          "search_ms": 1149.4428279999909
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.2584129999975175,
+          "search_ms": 1277.641023000001
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.432438999993792,
+          "search_ms": 1170.4932589999828
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 3.2814870000095198,
+          "search_ms": 1039.791665999985
+        },
+        {
+          "condition": "silence",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 0.04650799999694755,
+          "search_ms": 0.028272000008655596
+        }
+      ]
+    },
+    "neural_hash": {
+      "known_correct": 17,
+      "known_total": 20,
+      "negative_rejected": 5,
+      "negative_total": 5,
+      "median_search_ms": 0.1299810000148227,
+      "indexed_features": 618,
+      "records": [
+        {
+          "condition": "clean",
+          "truth": "200",
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.091374999987238,
+          "search_ms": 0.22077500000250438
+        },
+        {
+          "condition": "gain",
+          "truth": "200",
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.3264410000033422,
+          "search_ms": 0.15303499998253756
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 6,
+          "matched_fraction": 0.15789473684210525,
+          "feature_ms": 1.7732089999924483,
+          "search_ms": 0.14965999997684776
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 6,
+          "matched_fraction": 0.15789473684210525,
+          "feature_ms": 1.036193999993884,
+          "search_ms": 0.14330099998005608
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 8,
+          "matched_fraction": 0.21052631578947367,
+          "feature_ms": 1.076743999988139,
+          "search_ms": 0.25490500001978944
+        },
+        {
+          "condition": "clean",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 6,
+          "matched_fraction": 0.15789473684210525,
+          "feature_ms": 1.1776129999816476,
+          "search_ms": 0.12940999999955238
+        },
+        {
+          "condition": "gain",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 6,
+          "matched_fraction": 0.15789473684210525,
+          "feature_ms": 1.5086789999827488,
+          "search_ms": 0.1236820000087846
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 11,
+          "matched_fraction": 0.2894736842105263,
+          "feature_ms": 1.3553139999942232,
+          "search_ms": 0.1299810000148227
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 7,
+          "matched_fraction": 0.18421052631578946,
+          "feature_ms": 1.187447000006614,
+          "search_ms": 0.12143899999728092
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 6,
+          "matched_fraction": 0.15789473684210525,
+          "feature_ms": 1.2356880000083947,
+          "search_ms": 0.11044199999332704
+        },
+        {
+          "condition": "clean",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 10,
+          "matched_fraction": 0.2631578947368421,
+          "feature_ms": 1.1723240000094393,
+          "search_ms": 0.12270100000932871
+        },
+        {
+          "condition": "gain",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 10,
+          "matched_fraction": 0.2631578947368421,
+          "feature_ms": 1.144273000022622,
+          "search_ms": 0.1485489999879519
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 7,
+          "matched_fraction": 0.18421052631578946,
+          "feature_ms": 1.0480520000157867,
+          "search_ms": 0.20656399999552377
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 11,
+          "matched_fraction": 0.2894736842105263,
+          "feature_ms": 1.0574149999911242,
+          "search_ms": 0.11875500001679029
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 11,
+          "matched_fraction": 0.2894736842105263,
+          "feature_ms": 1.0147729999800958,
+          "search_ms": 0.12236999998549436
+        },
+        {
+          "condition": "clean",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 9,
+          "matched_fraction": 0.23684210526315788,
+          "feature_ms": 1.1066579999976511,
+          "search_ms": 0.1298409999890282
+        },
+        {
+          "condition": "gain",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 9,
+          "matched_fraction": 0.23684210526315788,
+          "feature_ms": 1.1172730000055253,
+          "search_ms": 0.12095799999656265
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "203",
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.0441960000093786,
+          "search_ms": 0.11147400002187169
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 10,
+          "matched_fraction": 0.2631578947368421,
+          "feature_ms": 1.986632000011923,
+          "search_ms": 0.17209300000331496
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 11,
+          "matched_fraction": 0.2894736842105263,
+          "feature_ms": 1.0266010000066217,
+          "search_ms": 0.16805700002464619
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.4655859999948007,
+          "search_ms": 0.19856200000845092
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.0847249999983433,
+          "search_ms": 0.10171900001409995
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.0766039999907662,
+          "search_ms": 0.1787230000047657
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 0.9527819999846088,
+          "search_ms": 0.15919400001962458
+        },
+        {
+          "condition": "silence",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 0.031986999999844556,
+          "search_ms": 0.0021339999989322678
+        }
+      ]
+    },
+    "neural_vector": {
+      "known_correct": 20,
+      "known_total": 20,
+      "negative_rejected": 5,
+      "negative_total": 5,
+      "median_search_ms": 14.096155999993698,
+      "indexed_features": 618,
+      "records": [
+        {
+          "condition": "clean",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 29,
+          "matched_fraction": 0.7631578947368421,
+          "feature_ms": 1.091374999987238,
+          "search_ms": 17.89975299999469
+        },
+        {
+          "condition": "gain",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 29,
+          "matched_fraction": 0.7631578947368421,
+          "feature_ms": 1.3264410000033422,
+          "search_ms": 12.426129999994373
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 26,
+          "matched_fraction": 0.6842105263157895,
+          "feature_ms": 1.7732089999924483,
+          "search_ms": 14.01187400000481
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 25,
+          "matched_fraction": 0.6578947368421053,
+          "feature_ms": 1.036193999993884,
+          "search_ms": 13.11707600001455
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "200",
+          "predicted": "200",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 25,
+          "matched_fraction": 0.6578947368421053,
+          "feature_ms": 1.076743999988139,
+          "search_ms": 12.66243800000666
+        },
+        {
+          "condition": "clean",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 20,
+          "matched_fraction": 0.5263157894736842,
+          "feature_ms": 1.1776129999816476,
+          "search_ms": 11.335895999991408
+        },
+        {
+          "condition": "gain",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 20,
+          "matched_fraction": 0.5263157894736842,
+          "feature_ms": 1.5086789999827488,
+          "search_ms": 12.563101000012011
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 19,
+          "matched_fraction": 0.5,
+          "feature_ms": 1.3553139999942232,
+          "search_ms": 10.970568999994157
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 15,
+          "matched_fraction": 0.39473684210526316,
+          "feature_ms": 1.187447000006614,
+          "search_ms": 13.608548999997083
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "201",
+          "predicted": "201",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 15,
+          "matched_fraction": 0.39473684210526316,
+          "feature_ms": 1.2356880000083947,
+          "search_ms": 12.678130000011834
+        },
+        {
+          "condition": "clean",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 24,
+          "matched_fraction": 0.631578947368421,
+          "feature_ms": 1.1723240000094393,
+          "search_ms": 12.680595000006178
+        },
+        {
+          "condition": "gain",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 24,
+          "matched_fraction": 0.631578947368421,
+          "feature_ms": 1.144273000022622,
+          "search_ms": 14.683470999983683
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 20,
+          "matched_fraction": 0.5263157894736842,
+          "feature_ms": 1.0480520000157867,
+          "search_ms": 14.521952999984933
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 23,
+          "matched_fraction": 0.6052631578947368,
+          "feature_ms": 1.0574149999911242,
+          "search_ms": 101.97134100002359
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "202",
+          "predicted": "202",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 28,
+          "matched_fraction": 0.7368421052631579,
+          "feature_ms": 1.0147729999800958,
+          "search_ms": 15.826563000018723
+        },
+        {
+          "condition": "clean",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 25,
+          "matched_fraction": 0.6578947368421053,
+          "feature_ms": 1.1066579999976511,
+          "search_ms": 14.457557999975279
+        },
+        {
+          "condition": "gain",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 25,
+          "matched_fraction": 0.6578947368421053,
+          "feature_ms": 1.1172730000055253,
+          "search_ms": 14.096155999993698
+        },
+        {
+          "condition": "noise8dB",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 22,
+          "matched_fraction": 0.5789473684210527,
+          "feature_ms": 1.0441960000093786,
+          "search_ms": 22.03976399999874
+        },
+        {
+          "condition": "pitch0.4pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 23,
+          "matched_fraction": 0.6052631578947368,
+          "feature_ms": 1.986632000011923,
+          "search_ms": 14.779382000000396
+        },
+        {
+          "condition": "speed0.3pct",
+          "truth": "203",
+          "predicted": "203",
+          "offset_error_seconds": 0.0097052154195012,
+          "votes": 28,
+          "matched_fraction": 0.7368421052631579,
+          "feature_ms": 1.0266010000066217,
+          "search_ms": 12.523102999978164
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.4655859999948007,
+          "search_ms": 14.126422999993338
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.0847249999983433,
+          "search_ms": 16.14920700001221
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 1.0766039999907662,
+          "search_ms": 19.565833000001476
+        },
+        {
+          "condition": "unknown",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 0.9527819999846088,
+          "search_ms": 14.842163999986724
+        },
+        {
+          "condition": "silence",
+          "truth": null,
+          "predicted": null,
+          "offset_error_seconds": null,
+          "votes": 0,
+          "matched_fraction": 0,
+          "feature_ms": 0.031986999999844556,
+          "search_ms": 0.0045369999952527
+        }
+      ]
+    }
+  }
+}
